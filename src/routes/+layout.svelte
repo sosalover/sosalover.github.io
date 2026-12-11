@@ -149,9 +149,13 @@
 			<p class="footer-eyebrow font-label">Get in touch</p>
 			<div class="footer-rule"></div>
 			<h2 class="footer-heading">Let's work together</h2>
-			<p class="footer-email">
-				<a href="mailto:thomasmoh314@gmail.com">thomasmoh314@gmail.com</a>
-			</p>
+			<ul class="footer-email">
+				<li><a href="mailto:thomasmoh314@gmail.com">thomasmoh314@gmail.com</a></li>
+				<li>
+					<span class="footer-email-label font-label">Writing</span>
+					<a href="mailto:thomasmohwriting@gmail.com">thomasmohwriting@gmail.com</a>
+				</li>
+			</ul>
 			<div class="footer-socials">
 				<a
 					href="https://www.linkedin.com/in/thomas-moh-39ab27196/"
@@ -338,8 +342,20 @@
 		color: var(--ink);
 	}
 	.footer-email {
+		list-style: none;
+		padding: 0;
 		font-size: 1.05rem;
 		margin: 0 0 2rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
+	}
+	.footer-email-label {
+		font-size: 0.7rem;
+		text-transform: uppercase;
+		letter-spacing: 0.12em;
+		color: var(--ink-soft);
+		margin-right: 0.6rem;
 	}
 	.footer-email a {
 		color: var(--sun-red);

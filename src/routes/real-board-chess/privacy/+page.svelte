@@ -1,6 +1,6 @@
 <script lang="ts">
 	// The app may be renamed: change its name here only.
-	const APP_NAME = 'Woodpusher';
+	const APP_NAME = 'Dumb Board';
 </script>
 
 <svelte:head>
@@ -38,7 +38,7 @@
 	<section class="mb-8">
 		<h2 class="text-xl font-bold mb-3 text-[var(--sun-red)]">What's Stored on Your Phone</h2>
 		<p class="text-[var(--ink-soft)] leading-relaxed">
-			Your settings, the game in progress, which puzzles you've solved and, if you connect Lichess,
+			Your settings, the game in progress and, if you connect Lichess,
 			the access token that lets the app play for you. These are stored only on your phone, and
 			deleting the app removes them.
 		</p>

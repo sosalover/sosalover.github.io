@@ -1,23 +1,28 @@
+<script lang="ts">
+	// The app may be renamed: change its name here only.
+	const APP_NAME = 'Woodpusher';
+</script>
+
 <svelte:head>
-	<title>Real Board Chess — Privacy Policy</title>
+	<title>{APP_NAME} — Privacy Policy</title>
 </svelte:head>
 
 <div class="pt-24 pb-20 px-8 max-w-3xl mx-auto text-[var(--ink)]">
-	<h1 class="text-4xl font-extrabold tracking-wide mb-2">Real Board Chess</h1>
+	<h1 class="text-4xl font-extrabold tracking-wide mb-2">{APP_NAME}</h1>
 	<p class="text-[var(--ink-soft)] text-sm mb-10">Privacy Policy — Last updated December 2026</p>
 
 	<section class="mb-8">
 		<p class="text-[var(--ink-soft)] leading-relaxed">
-			Real Board Chess lets you play chess on a real board. Your phone's camera reads your moves,
-			and the app speaks your opponent's moves.
+			{APP_NAME} (called Real Board Chess before version 1.1) lets you play chess on a real board. Your
+			phone's camera reads your moves, and the app speaks your opponent's moves.
 		</p>
 	</section>
 
 	<section class="mb-8">
 		<h2 class="text-xl font-bold mb-3 text-[var(--sun-red)]">What We Collect: Nothing</h2>
 		<p class="text-[var(--ink-soft)] leading-relaxed">
-			We don't run a server for Real Board Chess, so we receive no data from the app. There's no
-			account with us, no analytics, no ads and no tracking.
+			We don't run a server for {APP_NAME}, so we receive no data from the app. There's no account
+			with us, no analytics, no ads and no tracking.
 		</p>
 	</section>
 
@@ -33,8 +38,9 @@
 	<section class="mb-8">
 		<h2 class="text-xl font-bold mb-3 text-[var(--sun-red)]">What's Stored on Your Phone</h2>
 		<p class="text-[var(--ink-soft)] leading-relaxed">
-			Your settings, the game in progress and, if you connect Lichess, the access token that lets
-			the app play for you. These are stored only on your phone, and deleting the app removes them.
+			Your settings, the game in progress, which puzzles you've solved and, if you connect Lichess,
+			the access token that lets the app play for you. These are stored only on your phone, and
+			deleting the app removes them.
 		</p>
 	</section>
 
@@ -69,7 +75,7 @@
 	<section class="mb-8">
 		<h2 class="text-xl font-bold mb-3 text-[var(--sun-red)]">Children</h2>
 		<p class="text-[var(--ink-soft)] leading-relaxed">
-			Real Board Chess is not directed at children under 13.
+			{APP_NAME} is not directed at children under 13.
 		</p>
 	</section>
 

@@ -1,6 +1,6 @@
 <script lang="ts">
 	// The app may be renamed: change its name here only.
-	const APP_NAME = 'Real Board Chess';
+	const APP_NAME = 'Woodpusher';
 </script>
 
 <svelte:head>
@@ -13,8 +13,8 @@
 
 	<section class="mb-8">
 		<p class="text-[var(--ink-soft)] leading-relaxed">
-			{APP_NAME} reads your moves from an ordinary chess set with your phone's camera and speaks your
-			opponent's moves. It's made by Thomas Moh, an individual.
+			{APP_NAME} (called Real Board Chess before version 1.1) reads your moves from an ordinary chess
+			set with your phone's camera and speaks your opponent's moves. It's made by Thomas Moh, an individual.
 		</p>
 	</section>
 

@@ -1,6 +1,6 @@
 <script lang="ts">
 	// The app may be renamed: change its name here only.
-	const APP_NAME = 'Woodpusher';
+	const APP_NAME = 'Dumb Board';
 </script>
 
 <svelte:head>
